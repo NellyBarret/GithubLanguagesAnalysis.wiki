@@ -14,7 +14,7 @@ Le public ciblé est celui des **développeurs**.
 
 ### Sources de données choisies
 
-* API Github.
+* API Github
   * Intérêt : nous pouvons récupérer une masse conséquente de données sur tous les projets mis en public.
   * Limites : données uniquement sur les projets (et pas du tout sur les langages)
 * Wikidata
