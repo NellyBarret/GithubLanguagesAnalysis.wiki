@@ -12,7 +12,11 @@ Nous avons donc développé deux nouvelles idées de représentation pour nos do
 
 Le graphe ressemblera à ceci :
 
+![Diagramme_chord_cordial](https://monImage)
 
+ - Les langages sont répartis le long du cercle selon leur catégorie (obtenue via wikipedia)
+ - l'utilisation d'un langage est le nombre de projets qui l'utilise, pondéré par : le pourcentage du langage dans le projet concerné, le nombre de forks du projet, et le nombre d'étoiles du projet.
+ - Les traits représentent le nombre de fois où les langages sont utilisés ensembles à l'intérieur d'un même projet, pondéré par le nombre d'utilisations du langage dans les projets.
 
 Nous ne pouvons pas travailler tous ensembles sur la première version de ce diagramme. Jonathan s'occupera de faire une petite V1 que nous améliorerons ensuite tous ensemble
 
@@ -20,7 +24,12 @@ Nous ne pouvons pas travailler tous ensembles sur la première version de ce dia
 
 Le diagramme ressemblera à ceci :
 
-De même que pour le premier diagramme, il faut qu'une personne s'occupe de faire la V1. Il s'agira de Juliette
+![Diagramme_temporel](https://monImage)
+
+De même que pour le premier diagramme, il faut qu'une personne s'occupe de faire la V1. Il s'agira de Juliette.
+
+
+Pour les deux diagrammes, il faut penser à ajouter la métrique pour la taille des étiquettes ou la taille des ronds.
 
 ### Récupération des données
 
