@@ -13,6 +13,7 @@ Nous avons donc développé deux nouvelles idées de représentation pour nos do
 Le graphe ressemblera à ceci :
 
 
+
 Nous ne pouvons pas travailler tous ensembles sur la première version de ce diagramme. Jonathan s'occupera de faire une petite V1 que nous améliorerons ensuite tous ensemble
 
 ### Diagramme temporel 
