@@ -4,9 +4,8 @@ Cette page a pour objectif de rendre compte de notre progression
 ## Point lors de la séance du 20/12
 
 Deux problèmes principaux ont été soulevés depuis notre dernière réunion :
- * La liste déroulante prévue n'est pas idéale comme représentation du temps
- * L'idée des bulles représentant chacune un langage n'est pas idéale, car on ne peut pas leur définir facilement un position dans un espace à deux dimensions
-
+ * La liste déroulante prévue n'est pas idéale comme représentation du temps => nous allons adopter un système de barre qui se déplace en haut du diagramme pour modéliser le temps
+ * L'idée des bulles représentant chacune un langage n'est pas idéale, car on ne peut pas leur définir facilement un position dans un espace à deux dimensions => changer le graphe
 Nous avons donc développé deux nouvelles idées de représentation pour nos données : 
 
 ### Graphe cordial et rayon de soleil
