@@ -12,7 +12,7 @@ Nous avons donc développé deux nouvelles idées de représentation pour nos do
 
 Le graphe ressemblera à ceci :
 
-![Diagramme_chord_cordial](https://monImage)
+![Diagramme_chord_cordial](https://github.com/NellyBarret/GithubLanguagesAnalysis/blob/master/diagramme_cordial.jpg)
 
  - Les langages sont répartis le long du cercle selon leur catégorie (obtenue via wikipedia)
  - l'utilisation d'un langage est le nombre de projets qui l'utilise, pondéré par : le pourcentage du langage dans le projet concerné, le nombre de forks du projet, et le nombre d'étoiles du projet.
@@ -24,7 +24,7 @@ Nous ne pouvons pas travailler tous ensembles sur la première version de ce dia
 
 Le diagramme ressemblera à ceci :
 
-![Diagramme_temporel](https://monImage)
+![Diagramme_temporel](https://github.com/NellyBarret/GithubLanguagesAnalysis/blob/master/diagramme_temporel.jpg)
 
 De même que pour le premier diagramme, il faut qu'une personne s'occupe de faire la V1. Il s'agira de Juliette.
 
