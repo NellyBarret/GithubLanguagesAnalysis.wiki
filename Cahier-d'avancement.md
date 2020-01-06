@@ -47,3 +47,5 @@ La répartition du travail pour les vacances de Noël sera donc la suivante :
  - Juliette : Faire une première version du diagramme temporel
  - Jonathan : Faire une première version du graphe cordial / rayon de soleil
  - Nelly/Luc : Scan et mise en ligne des nouveaux diagrammes (Nelly) ; Mise à jour du cahier d'avancement par rapport au dernier point du 20 décembre (Luc)
+
+![Diagramme cordial](https://drive.google.com/uc?export=view&id=1IUsJbWMFXspKRtlBCLEtTkxYaylwi4qM)
