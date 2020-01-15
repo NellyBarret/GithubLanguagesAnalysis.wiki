@@ -1,6 +1,4 @@
-# Document de cadrage
-
-### Quel est le problème abordé / à quel besoin répondez vous ?
+### Quel est le problème abordé / à quel besoin répondez-vous ?
 
 Nous souhaitons visualiser l'évolution de la popularité des langages au fil des années (notamment par type d'utilisation) et les langages utilisés conjointement.
 
@@ -31,9 +29,9 @@ Les données ont déjà été testées sans problème. Nous avons déjà fait un
 
 ### Organisation
 
-> * Quels moyens de communications avez vous mis en place (email, tracking github, slack...) ?
-> * Quelles sessions de travail avez vous prévu hors du cours d’ici au 9 janvier ?
-> * Quels rôles avez vous identifiés au sein du groupe (design, développement D3, pré-traitement des données, suivi, etc.) ? Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue à la conception et au code des visualisations. Nous utilisons les fonctions de suivi de projet de github pour évaluer en partie la contribution de chacun au projet.
+> * Quels moyens de communications avez-vous mis en place (email, tracking github, slack...) ?
+> * Quelles sessions de travail avez-vous prévu hors du cours d’ici au 9 janvier ?
+> * Quels rôles avez-vous identifiés au sein du groupe (design, développement D3, pré-traitement des données, suivi, etc.) ? Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue à la conception et au code des visualisations. Nous utilisons les fonctions de suivi de projet de github pour évaluer en partie la contribution de chacun au projet.
 
 Pour la communication nous avons mis en place une discussion Messenger pour tracer le suivi de notre projet et pour tout ce qui est complémentaire (réunions, répartition des tâches, ...). Le GitHub nous permettra d'avoir un tracking du code tout au long du projet. Nous avons prévu des sessions de travail durant les week-end à venir. Sinon, nous utiliserons Discord pour travailler à distance. 
 
