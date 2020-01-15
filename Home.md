@@ -1,7 +1,6 @@
-Welcome to the dataviz wiki!
+## Analyse de la popularité des langages utilisés sur GitHub
 
-## Sujet du projet
-Analyse des langages utilisés sur GitHub
+Bienvenue sur le wiki du projet **Analyse de la popularité des langages utilisés sur GitHub** !
 
 ## Membres du projet 
 - Nelly Barret 11507461
