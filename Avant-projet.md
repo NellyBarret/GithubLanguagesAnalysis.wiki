@@ -1,4 +1,4 @@
-# Document d'avant projet
+# Document d'avant-projet
 
 ## Contexte
 
@@ -17,7 +17,7 @@ Question retenue : comment pourrait-on visualiser les liens entre les langages d
 
 ## Brainstorming
 
-Pour ce brainstorming, les langages utilisés font référence aux lanages utilisés dans un projet. Pour que les visualisations soient pertinentes, nous combinerons les données de beaucoup de projets.
+Pour ce brainstorming, les langages utilisés font référence aux langages utilisés dans un projet. Pour que les visualisations soient pertinentes, nous combinerons les données de beaucoup de projets.
 
 - lien entre les langages utilisés (pourcentage du langage par rapport au reste du projet)
 - lien avec la taille du projet
