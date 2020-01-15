@@ -1,5 +1,3 @@
-# Document d'avant-projet
-
 ## Contexte
 
 - comment pourrait-on visualiser les liens entre les langages de programmation au fur et à mesure du temps ?
