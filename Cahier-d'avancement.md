@@ -4,20 +4,20 @@ Cette page a pour objectif de rendre compte de notre progression.
 
 Deux problèmes principaux ont été soulevés depuis notre dernière réunion :
  * La liste déroulante prévue n'est pas idéale comme représentation du temps => nous allons adopter un système de barre qui se déplace en haut du diagramme pour modéliser le temps
- * L'idée des bulles représentant chacune un langage n'est pas idéale, car on ne peut pas leur définir facilement un position dans un espace à deux dimensions => changer le graphe
+ * L'idée des bulles représentant chacune un langage n'est pas idéale, car on ne peut pas leur définir facilement une position dans un espace à deux dimensions => changer le graphe
 Nous avons donc développé deux nouvelles idées de représentation pour nos données : 
 
 ### Graphe cordial et rayon de soleil
 
 Le graphe ressemblera à ceci :
 
-![Diagramme_chord_cordial](https://github.com/NellyBarret/GithubLanguagesAnalysis/blob/master/diagramme_cordial.jpg)
+![Diagramme_cordial](https://github.com/NellyBarret/GithubLanguagesAnalysis/blob/master/diagramme_cordial.jpg)
 
  - Les langages sont répartis le long du cercle selon leur catégorie (obtenue via wikipedia)
- - l'utilisation d'un langage est le nombre de projets qui l'utilise, pondéré par : le pourcentage du langage dans le projet concerné, le nombre de forks du projet, et le nombre d'étoiles du projet.
- - Les traits représentent le nombre de fois où les langages sont utilisés ensembles à l'intérieur d'un même projet, pondéré par le nombre d'utilisations du langage dans les projets.
+ - L'utilisation d'un langage est le nombre de projets qui l'utilise, pondéré par : le pourcentage du langage dans le projet concerné, le nombre de forks du projet, et le nombre d'étoiles du projet.
+ - Les traits représentent le nombre de fois où les langages sont utilisés ensemble à l'intérieur d'un même projet, pondéré par le nombre d'utilisations du langage dans les projets.
 
-Nous ne pouvons pas travailler tous ensembles sur la première version de ce diagramme. Jonathan s'occupera de faire une petite V1 que nous améliorerons ensuite tous ensemble.
+Nous ne pouvons pas travailler tous ensemble sur la première version de ce diagramme. Jonathan s'occupera de faire une petite V1 que nous améliorerons ensuite tous ensemble.
 
 ### Diagramme temporel 
 
@@ -32,7 +32,7 @@ Pour les deux diagrammes, il faut penser à ajouter la métrique pour la taille 
 
 ### Récupération des données
 
-Nelly a commencé et va continuer la récupération des données via un script python interrogeant l'API github. 
+Nelly a commencé et va continuer la récupération des données via un script Python interrogeant l'API de github. 
 Luc s'occupera de traiter ces données brutes récupérées, afin qu'elles correspondent à ce que l'on attend exactement dans les diagrammes.
 
 Il faut aussi récupérer des données sur les langages depuis wikipedia. Jonathan veut bien s'en charger.
@@ -50,4 +50,4 @@ La répartition du travail pour les vacances de Noël sera donc la suivante :
 
 ### Mise à jour 
 
-Jonathan s'est occupé de prendre en compte les améliorations proposées durant la soutenance. Nelly et Juliette se sont occupées de mettre à jour les différents documents. Luc a terminé la récupération de données.
+Jonathan s'est occupé de prendre en compte les améliorations proposées durant la soutenance. Nelly et Juliette se sont occupées de mettre à jour les différents documents et de finaliser le rendu selon les consignes. Luc a terminé la récupération de données.
