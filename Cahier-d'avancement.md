@@ -62,4 +62,8 @@ Remarques à prendre en compte :
 
 ## Point du  17/01/2020
 
-Finalement, nous n'avons pas utilisé WikiData. En effet, nous nous sommes rendus compte que cela n'apporterai pas assez de bénéfices à nos visualisations.
+Nous avons allégé l'interface des paramètres des deux visualisations en utilisant des tooltip et des points d'interrogation que l'on peut sruvoler pour plus de détails. Nous avons aussi revu, sous les conseils de notre enseignant, les sliders des années.
+
+## Point final
+
+Nous avons réussi à tenir les objectifs principaux que nous nous étions fixés. Finalement, nous n'avons pas utilisé WikiData car nous nous sommes rendus compte que cela n'apporterai pas assez de bénéfices à nos visualisations. Nous avons aussi contextualisé notre projet pour que chacun puisse s'y retrouver. 
