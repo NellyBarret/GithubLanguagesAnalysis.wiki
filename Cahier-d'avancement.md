@@ -61,3 +61,5 @@ Remarques à prendre en compte :
  3. Donner des valeurs / estimations / ordres de grandeur 
 
 ## Point du  17/01/2020
+
+Finalement, nous n'avons pas utilisé WikiData. En effet, nous nous sommes rendus compte que cela n'apporterai pas assez de bénéfices à nos visualisations.
