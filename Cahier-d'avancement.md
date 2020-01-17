@@ -1,13 +1,6 @@
 Cette page a pour objectif de rendre compte de notre progression.
 
-## Point lors de la séance du 20/12/2019
-
-Deux problèmes principaux ont été soulevés depuis notre dernière réunion :
- * La liste déroulante prévue n'est pas idéale comme représentation du temps => nous allons adopter un système de barre qui se déplace en haut du diagramme pour modéliser le temps
- * L'idée des bulles représentant chacune un langage n'est pas idéale, car on ne peut pas leur définir facilement une position dans un espace à deux dimensions => changer le graphe
-Nous avons donc développé deux nouvelles idées de représentation pour nos données : 
-
-### Graphe cordial et rayon de soleil
+## Graphe cordial et rayon de soleil
 
 Le graphe ressemblera à ceci :
 
@@ -19,7 +12,7 @@ Le graphe ressemblera à ceci :
 
 Nous ne pouvons pas travailler tous ensemble sur la première version de ce diagramme. Jonathan s'occupera de faire une petite V1 que nous améliorerons ensuite tous ensemble.
 
-### Diagramme temporel 
+## Diagramme temporel 
 
 Le diagramme ressemblera à ceci :
 
@@ -30,12 +23,19 @@ De même que pour le premier diagramme, il faut qu'une personne s'occupe de fair
 
 Pour les deux diagrammes, il faut penser à ajouter la métrique pour la taille des étiquettes ou la taille des ronds.
 
-### Récupération des données
+## Récupération des données
 
 Nelly a commencé et va continuer la récupération des données via un script Python interrogeant l'API de github. 
 Luc s'occupera de traiter ces données brutes récupérées, afin qu'elles correspondent à ce que l'on attend exactement dans les diagrammes.
 
 Il faut aussi récupérer des données sur les langages depuis wikipedia. Jonathan veut bien s'en charger.
+
+## Point lors de la séance du 20/12/2019
+
+Deux problèmes principaux ont été soulevés depuis notre dernière réunion :
+ * La liste déroulante prévue n'est pas idéale comme représentation du temps => nous allons adopter un système de barre qui se déplace en haut du diagramme pour modéliser le temps
+ * L'idée des bulles représentant chacune un langage n'est pas idéale, car on ne peut pas leur définir facilement une position dans un espace à deux dimensions => changer le graphe
+Nous avons donc développé deux nouvelles idées de représentation pour nos données : 
 
 ### Répartition du travail sur les 15 prochains jours de vacances
 
@@ -51,6 +51,7 @@ La répartition du travail pour les vacances de Noël sera donc la suivante :
 ### Mise à jour 
 
 Jonathan s'est occupé de prendre en compte les améliorations proposées durant la soutenance. Nelly et Juliette se sont occupées de mettre à jour les différents documents et de finaliser le rendu selon les consignes. Luc a terminé la récupération de données.
+
 
 ## Point du 06/01/2020
 
