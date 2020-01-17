@@ -30,7 +30,7 @@ Luc s'occupera de traiter ces données brutes récupérées, afin qu'elles corre
 
 Il faut aussi récupérer des données sur les langages depuis wikipedia. Jonathan veut bien s'en charger.
 
-## Point lors de la séance du 20/12/2019
+## Point du 20/12/2019
 
 Deux problèmes principaux ont été soulevés depuis notre dernière réunion :
  * La liste déroulante prévue n'est pas idéale comme représentation du temps => nous allons adopter un système de barre qui se déplace en haut du diagramme pour modéliser le temps
