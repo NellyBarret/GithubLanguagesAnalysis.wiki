@@ -1,6 +1,6 @@
 Cette page a pour objectif de rendre compte de notre progression.
 
-## Point lors de la séance du 20/12
+## Point lors de la séance du 20/12/2019
 
 Deux problèmes principaux ont été soulevés depuis notre dernière réunion :
  * La liste déroulante prévue n'est pas idéale comme représentation du temps => nous allons adopter un système de barre qui se déplace en haut du diagramme pour modéliser le temps
@@ -51,3 +51,12 @@ La répartition du travail pour les vacances de Noël sera donc la suivante :
 ### Mise à jour 
 
 Jonathan s'est occupé de prendre en compte les améliorations proposées durant la soutenance. Nelly et Juliette se sont occupées de mettre à jour les différents documents et de finaliser le rendu selon les consignes. Luc a terminé la récupération de données.
+
+## Point du 06/01/2020
+
+Remarques à prendre en compte :
+ 1. Mieux lier les graphiques
+ 2. Parmi les controles, supprimer ceux qui ne sont pas judicieux.
+ 3. Donner des valeurs / estimations / ordres de grandeur 
+
+## Point du  17/01/2020
